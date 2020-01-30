@@ -23,3 +23,11 @@ The proxy can…
 * Alternately serve up successful and chaos responses
 * Rotate between multiple configurations, applying different failing behaviour at different points in time
 * Ignore particular URL patterns, allowing you to fail on only certain resources.
+
+## What happens? 
+
+Once you have registered a chaos URL and created a configuration, depending on your settings there are a number of possible outcomes. 
+
+However, the logic for determining a response is generally
+
+![chaos-flow](https://nugetimages.blob.core.windows.net/chaosapi/chaos-flow.png)
