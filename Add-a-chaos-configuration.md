@@ -1,5 +1,38 @@
 Once you have an API key, you can add configurations that will be used to generate chaos when processing your requests
 
+```
+POST http://chaosapi.tech/chaos/configuration HTTP/1.1
+Host: chaosapi.tech
+Content-Length: 790
+Content-Type: Application/json
+
+{
+    "apiKey": "the-guid-from-the-hostmapping-operation",
+    "chaosInterval": "10",
+    "configurationRotationInterval": "30",
+    "enabled": "true",
+    "chaosSettings": [{
+        "name": "RandomErrors",
+        "maxResponseDelayTime": "800",
+        "minResponseDelayTime": "100",
+        "percentageOfChaos": "75",
+        "percentageOfSlowResponses": "0",
+        "httpResponses": [
+            {"statusCode": "401"}, 
+            {"statusCode": "404"},
+            {"statusCode": "502"},
+            {"statusCode": "500"},
+            {"statusCode": "503"}
+        ]}, {
+        "name": "Slow",
+        "maxResponseDelayTime": "3000",
+        "minResponseDelayTime": "1500",
+        "percentageOfChaos": "100",
+        "percentageOfSlowResponses": "100", 
+        "ignoreUrls": [{"pattern": "addresses"}, {"pattern": "account"}  ]
+    }]
+}
+```
 
 ### Enabled
 
