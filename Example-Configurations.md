@@ -1,13 +1,4 @@
-## No config but dynamic
-
-No configurations initially defined, but an endpoint exposed that will allow you to add them dynamically. Until you have added a configuration, a delegating handler is not registered and no code is executed.
-
-Use the [configuration endpoint](https://github.com/dylan-asos/Chaos.WebApi/wiki/Endpoints-and-Dynamic-Updates) to apply a configuration and register a handler.
-
-```xml
-<remoteSettings allowDynamicConfigurationUpdate="true"/>
-```
-
+A few examples of the types of configurations you could create
 
 ### Slow API
 Every 60 seconds, add delay between 1 and 5 seconds to all API calls.
