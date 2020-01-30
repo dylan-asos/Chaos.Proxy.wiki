@@ -15,7 +15,7 @@ You need to test slow responses and their impact on your composition logic
 
 In this scenario, you would obtain a **chaos URL** for dependency I, update your service so that it uses this URL instead of origin and you're ready to test.
 
-The handler can…
+The proxy can…
 
 * Randomly return http status codes from a list of defined items
 * Add delay to responses
@@ -23,4 +23,3 @@ The handler can…
 * Alternately serve up successful and chaos responses
 * Rotate between multiple configurations, applying different failing behaviour at different points in time
 * Ignore particular URL patterns, allowing you to fail on only certain resources.
-
